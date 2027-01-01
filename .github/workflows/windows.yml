@@ -29,7 +29,7 @@ jobs:
       - uses: ilammy/msvc-dev-cmd@v1
 
       - name: Set up vcpkg
-        uses: lukka/run-vcpkg@v11.6
+        uses: lukka/run-vcpkg@v11.7
         with:
           vcpkgJsonGlob: vcpkg.json
 
