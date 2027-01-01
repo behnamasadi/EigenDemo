@@ -45,7 +45,7 @@ jobs:
 
       - name: Set up vcpkg
         if: matrix.deps == 'vcpkg'
-        uses: lukka/run-vcpkg@v11.6
+        uses: lukka/run-vcpkg@v11.7
         with:
           vcpkgJsonGlob: vcpkg.json
 
